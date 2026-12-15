@@ -1,4 +1,4 @@
-name: demo-pipeline
+name: demo-pipeline-test
 
 on:
   push:
